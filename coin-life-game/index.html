@@ -143,6 +143,20 @@
             to { background-position: 0 100%; }
         }
     </style>
+
+<style id="royi-restyle">
+:root{--pixel-bg:#171412;--pixel-green:#4ade80;--pixel-red:#fb7185;--pixel-gold:#fbbf24;--pixel-neon-blue:#f9a8d4;--pixel-neon-pink:#e11d48}
+body{background:radial-gradient(1200px 700px at 50% -10%,#3b1d2a 0%,#171412 55%)!important}
+#game-container{background:linear-gradient(180deg,#241a20 0%,#171412 60%,#120f0e 100%)!important}
+.city-bg{background:linear-gradient(180deg,#2a1a22,#171412)!important}
+.neon-text-blue{text-shadow:0 0 18px rgba(249,168,212,.55)!important;color:#fdf2f4!important}
+.neon-text-pink{text-shadow:0 0 18px rgba(225,29,72,.6)!important;color:#fda4af!important}
+.pixel-btn{border-radius:14px!important;border-width:0!important;box-shadow:0 10px 24px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.25)!important;transition:transform .15s ease,filter .15s ease}
+.pixel-btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.pixel-btn:active{transform:translateY(0) scale(.98)}
+.bg-gray-900,.bg-gray-800,.bg-black\/50{background:rgba(38,30,32,.82)!important;backdrop-filter:blur(12px);border:1px solid rgba(251,207,232,.22)!important;border-radius:18px!important;box-shadow:0 24px 60px rgba(0,0,0,.45)!important}
+input[type=range]{accent-color:#e11d48}
+</style>
 </head>
 <body>
     <div id="game-container" class="relative overflow-hidden">
