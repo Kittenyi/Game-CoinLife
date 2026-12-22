@@ -2,6 +2,8 @@
 
 一个基于Web的加密货币交易模拟游戏，体验7天的币圈生活。
 
+[在线体验](https://kittenyi.github.io/Game-CoinLife/) · [项目介绍](https://royi.one/article/coinlife)
+
 ## 🎮 游戏简介
 
 在这个像素风格的模拟游戏中，你将体验一个新币种从种子期到终局期的完整生命周期。通过7天的交易决策，感受币圈的疯狂与残酷。
@@ -25,14 +27,14 @@
 
 ### 在线游戏
 
-直接访问 [GitHub Pages](https://yourusername.github.io/coin-life) 开始游戏
+直接访问 [GitHub Pages](https://kittenyi.github.io/Game-CoinLife/) 开始游戏
 
 ### 本地运行
 
 1. 克隆仓库：
 ```bash
-git clone https://github.com/yourusername/coin-life.git
-cd coin-life
+git clone https://github.com/Kittenyi/Game-CoinLife.git
+cd Game-CoinLife
 ```
 
 2. 使用任意HTTP服务器运行：
