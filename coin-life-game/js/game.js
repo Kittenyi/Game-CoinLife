@@ -517,7 +517,7 @@ function startNight() {
 }
 
 function animateNight() {
-    ctx.fillStyle = '#241a20'; // Night Sky
+    ctx.fillStyle = '#0f172a'; // Night Sky
     ctx.fillRect(0, 0, canvas.width, canvas.height);
     
     // Draw Stars
@@ -568,7 +568,7 @@ function animateNight() {
     
     // 2. Draw K-Line (Simplified as Line chart for smooth animation)
     ctx.beginPath();
-    ctx.strokeStyle = change >= 0 ? '#4ade80' : '#fb7185';
+    ctx.strokeStyle = change >= 0 ? '#4ade80' : '#ef4444';
     ctx.lineWidth = 4;
     
     // Map price to screen Y - 调整缩放让变化更明显
@@ -676,7 +676,7 @@ function drawBed(ctx, x, y, delta, hasCoin) {
     } else if (mood === 'smug') {
         drawGuy(ctx, 0, 0, '-_-'); // Sleeping peacefully while world burns
         // Shield effect
-        ctx.strokeStyle = '#f9a8d4';
+        ctx.strokeStyle = '#00f3ff';
         ctx.beginPath();
         ctx.arc(0, 5, 30, 0, Math.PI*2);
         ctx.stroke();
@@ -692,7 +692,7 @@ function drawBed(ctx, x, y, delta, hasCoin) {
 function drawGuy(ctx, x, y, face) {
     ctx.fillStyle = '#fca5a5'; // Skin
     ctx.fillRect(-5, -10, 10, 10); // Head
-    ctx.fillStyle = '#f472b6'; // PJ
+    ctx.fillStyle = '#3b82f6'; // PJ
     ctx.fillRect(-8, 0, 25, 5); // Body lying down
     
     // Draw sleep bubble (zZZ) above head, not on face
@@ -734,7 +734,7 @@ function createFirework(x, y) {
             vx: (Math.random() - 0.5) * 10,
             vy: (Math.random() - 0.5) * 10,
             life: 50,
-            color: Math.random() > 0.5 ? '#fbbf24' : '#e11d48'
+            color: Math.random() > 0.5 ? '#fbbf24' : '#ff00ff'
         });
     }
     AudioSys.explosion();
@@ -772,7 +772,7 @@ function spawnDanmaku() {
     el.className = "danmaku text-white font-bold pixel-font";
     el.innerText = text;
     el.style.top = Math.random() * 200 + "px";
-    el.style.color = Math.random() > 0.5 ? "#4ade80" : "#fb7185";
+    el.style.color = Math.random() > 0.5 ? "#4ade80" : "#ef4444";
     el.style.fontSize = (Math.random() * 0.5 + 0.8) + "rem"; // 随机大小
     
     document.getElementById('danmaku-container').appendChild(el);
